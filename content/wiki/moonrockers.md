@@ -1,18 +1,15 @@
 +++
-title = "Moonrockers"
 draft = false
-tags = ["Animatronic Shows"]
-categories = ["Creative Engineering"]
-
-
+title = "Moonrockers"
 startDate = ""
 endDate = ""
-contributors = ["Animatronicanimationdude","CorrectorMan","Saan1ty","BurgersNuggs445","The 64th Gamer","GallaRBX2","YBP123","Montfortdog"]
-citations = ["<a href=\"https://www.showbizpizza.com/info/promo/cei/cei_moonrockers.pdf\">https://www.showbizpizza.com/info/promo/cei/cei_moonrockers.pdf</a>"]
 pageThumbnailFile = "BTDHx83cBYUKC8eIPfd5.avif"
+contributors = ["Animatronicanimationdude", "CorrectorMan", "Saan1ty", "BurgersNuggs445", "The 64th Gamer", "GallaRBX2", "YBP123", "Montfortdog", "Meatmel"]
+citations = ["<a href=\"https://www.showbizpizza.com/info/promo/cei/cei_moonrockers.pdf\">https://www.showbizpizza.com/info/promo/cei/cei_moonrockers.pdf</a>"]
+tags = ["Animatronic Shows"]
+categories = ["Creative Engineering"]
 +++
-
-***The Moonrockers*** are a Rock-afire Explosion retrofit created by Burt "Sal" Wilson in 1985. Only one set was created and is currently being moved to the new Creative Engineering Museum. They are is a state of disrepair due to the blast of 2013, but are being repaired for use in the museum.
+***The Moonrockers*** are a Rock-afire Explosion retrofit created by Burt "Sal" Wilson in 1985. Only one set was created and is currently being moved to the new Creative Engineering Museum. They are in a state of disrepair due to the blast of 2013, but are being repaired for use in the museum.
 
 ## History
 
@@ -37,16 +34,16 @@ Most recently, as preparations for the move to the {{< wiki-link "Creative Engin
 ## Videos
 
 | Link                                                | Description                                                                                                         | Filming Date |
-|-----------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------|
+| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------ |
 | [Link](https://youtu.be/5bXxbHiRX4o?t=94)           | 1992 Demo of CEI Animatronics - Footage from 1992 featuring various animatronics, with Moonrocker footage among it. | 1992         |
 | [Link](https://www.youtube.com/watch?v=kAOFs_PN9Kk) | Disassembly of the Moonrockers for preparation for the museum                                                       | 2022         |
 
 ## Trivia
 
-- Princess Haley has a shiny moon, and star on her face. This was presumed to light up in the spotlight.
-- Princess Haley is named after Burt 'Sal' Wilson's daughter.
-- Princess Haley has a new body shell, and is the only Moonrockers character confirmed to have a new shell.
-- Quazar reuses Bubba's chest.
-- They were showcased at the IAAPA while Mitzi’s voice actor would perform alongside them.
-- The Moonrocker's songs were designed with missing lyrics in order to have someone perform alongside them.
-- Ozone's boots use the same mold as Dook's
+* Princess Haley has a shiny moon, and star on her face. This was presumed to light up in the spotlight.
+* Princess Haley is named after Burt 'Sal' Wilson's daughter.
+* Princess Haley has a new body shell, and is the only Moonrockers character confirmed to have a new shell.
+* Quazar reuses Bubba's chest.
+* They were showcased at the IAAPA while Mitzi’s voice actor would perform alongside them.
+* The Moonrocker's songs were designed with missing lyrics in order to have someone perform alongside them.
+* Ozone's boots use the same mold as Dook's
